@@ -1,0 +1,1 @@
+/data/data/com.termux/files/home/cs_100days_challenge/cat_folder

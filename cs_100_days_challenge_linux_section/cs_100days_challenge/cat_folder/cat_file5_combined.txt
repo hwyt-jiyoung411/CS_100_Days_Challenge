@@ -1,0 +1,15 @@
+Wed Nov 12 10:46:56 +0630 2025
+/data/data/com.termux/files/home/cs_100days_challenge/cat_folder
+Linux
+Java
+Git & GitHub
+Math
+Python
+
+
+
+
+Javascript
+Kotlin
+Dart
+Figma

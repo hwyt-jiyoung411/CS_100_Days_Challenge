@@ -1,0 +1,8 @@
+total 0
+-rw-------. 1 u0_a801 u0_a801 0 Nov 10 12:00 ls_file1.txt
+-rw-------. 1 u0_a801 u0_a801 0 Nov 10 12:00 ls_file2.txt
+-rw-------. 1 u0_a801 u0_a801 0 Nov 10 11:58 ls_file3.txt
+-rw-------. 1 u0_a801 u0_a801 0 Nov 10 11:58 ls_file4.java
+-rw-------. 1 u0_a801 u0_a801 0 Nov 10 11:58 ls_file5.html
+-rw-------. 1 u0_a801 u0_a801 0 Nov 10 11:58 ls_file6.js
+-rw-------. 1 u0_a801 u0_a801 0 Nov 11 14:02 ls_file7_out.txt

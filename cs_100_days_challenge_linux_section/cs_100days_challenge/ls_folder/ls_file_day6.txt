@@ -1,0 +1,39 @@
+Tue Nov 11 14:14:10 +0630 2025
+    1  date
+    2  cd cs_100days_challenge/ls_folder/
+    3  ls
+    4  ls -lS > ls_file7_out.txt
+    5  cat ls_file7_out.txt 
+    6  ls > ls_file8_out.txt
+    7  cat ls_file8_out.txt 
+    8  cd ~
+    9  ls
+   10  ls -d */
+   11  cd cs_100days_challenge/ls_folder/
+   12  mkdir folder{1,2}
+   13  ls
+   14  clear
+   15  mkdir folder{3,4,5}
+   16  ls
+   17  ls -d folder{1,2}
+   18  man ls
+   19  touch ls_file_day6.txt
+   20  date
+   21  date > ls_file_day6.txt 
+   22  cat ls_file_day6.txt
+   23  history >> ls_file_day6.txt 
+total 30
+drwx------. 2 u0_a801 u0_a801 3488 Nov 11 14:08 folder1
+drwx------. 2 u0_a801 u0_a801 3488 Nov 11 14:08 folder2
+drwx------. 2 u0_a801 u0_a801 3488 Nov 11 14:09 folder3
+drwx------. 2 u0_a801 u0_a801 3488 Nov 11 14:09 folder4
+drwx------. 2 u0_a801 u0_a801 3488 Nov 11 14:09 folder5
+-rw-------. 1 u0_a801 u0_a801    0 Nov 10 12:00 ls_file1.txt
+-rw-------. 1 u0_a801 u0_a801    0 Nov 10 12:00 ls_file2.txt
+-rw-------. 1 u0_a801 u0_a801    0 Nov 10 11:58 ls_file3.txt
+-rw-------. 1 u0_a801 u0_a801    0 Nov 10 11:58 ls_file4.java
+-rw-------. 1 u0_a801 u0_a801    0 Nov 10 11:58 ls_file5.html
+-rw-------. 1 u0_a801 u0_a801    0 Nov 10 11:58 ls_file6.js
+-rw-------. 1 u0_a801 u0_a801  419 Nov 11 14:02 ls_file7_out.txt
+-rw-------. 1 u0_a801 u0_a801  113 Nov 11 14:04 ls_file8_out.txt
+-rw-------. 1 u0_a801 u0_a801  557 Nov 11 14:15 ls_file_day6.txt

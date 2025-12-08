@@ -1,0 +1,7 @@
+total 20
+-rw-------. 1 u0_a801 u0_a801  65 Nov 12 10:47 cat_file
+-rw-------. 1 u0_a801 u0_a801  31 Nov 12 10:46 cat_file.txt
+-rw-------. 1 u0_a801 u0_a801   0 Nov 12 11:07 cat_file1.txt
+-rw-------. 1 u0_a801 u0_a801  65 Nov 12 10:48 cat_file2.txt
+-rw-------. 1 u0_a801 u0_a801  69 Nov 12 11:04 cat_file4.txt
+-rw-------. 1 u0_a801 u0_a801 165 Nov 12 11:06 cat_file5_combined.txt
